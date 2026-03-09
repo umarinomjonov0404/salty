@@ -1,0 +1,72 @@
+.intro{
+    margin-top: 100px;
+    padding: 70px 0px;
+    background-color: #FAF8ED;
+
+    &__content{
+        display: flex;
+        align-items: center;
+        gap: 60px;
+
+        &__el{
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+
+            .title{
+                @include title(700, $black)
+            }
+
+            .text{
+                max-width: 500px;
+                font-size: 18px;
+                color: #5B5F62;
+                font-weight: 400;
+            }
+
+            .form{
+                margin-top: 20px;
+                padding: 11px 0px;
+                background-color: $white;
+                align-self: flex-start;
+                border-radius: 38px;
+                box-shadow: 0px 28px 56px -6px #F66F4D0D;
+                position: relative;
+
+                &__inp{
+                    padding: 0px 20px;
+                    font-size: 15px;
+                    color: #9498A4;
+                    font-weight: 400;
+                }
+
+                &__inp:nth-child(2)::before{
+                    content: "";
+                    position: absolute;
+                    width: 1px;
+                    height: 61px;
+                    background-color: #EAEAEB;
+                    left: 200px;
+                    top: 8px;
+                }
+
+                &__btn{
+                    padding: 15px 17px;
+                    border-radius: 50%;
+                    background-color: $orange;
+                    font-size: 20px;
+                    color: $white;
+                    margin: 0px 20px;
+                }
+            }
+        }
+
+        &__img{
+
+            .img{
+                width: 533px;
+                height: 555px;
+            }
+        }
+    }
+}

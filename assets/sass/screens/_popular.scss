@@ -1,0 +1,98 @@
+.popular{
+    background-color: #FAF8ED;
+    padding: 70px;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+
+        &__header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .title{
+                max-width: 400px;
+                @include content(600, $black)
+            }
+
+            .item{
+                display: flex;
+                gap: 15px;
+
+                .btns__prev1{
+                    border: 1px solid $black;
+                    padding: 13px 17px;
+                    border-radius: 50%;
+                    font-size: 18px;
+                    color: $black;
+                }
+
+                .btns__next1{
+                    border: 1px solid $black;
+                    padding: 13px 17px;
+                    border-radius: 50%;
+                    font-size: 18px;
+                    color: $black;
+                }
+            }
+        }
+
+        .swiper-wrapper{
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+
+            .swiper__slide{
+                padding: 15px 15px 30px 15px;
+                border: 3px solid $white;
+                border-radius: 16px;
+
+                &__el{
+                    margin-top: 25px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .el__title{
+                        font-size: 24px;
+                        font-weight: 600;
+                        color: $black;
+                    }
+
+                    .el__text{
+                        font-size: 15px;
+                        font-weight: 400;
+                        color: #5B5F62;
+                    }
+
+                    .card{
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        margin-top: 20px;
+
+                        &__text{
+                            font-size: 24px;
+                            font-weight: 600;
+                            color: $black;
+
+                            span{
+                                font-size: 15px;
+                                color: #5B5F62;
+                            }
+                        }
+
+                        &__link{
+                            padding: 10px 15px;
+                            background-color: #2D3134;
+                            border-radius: 46px;
+                            @include text(400, $white)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

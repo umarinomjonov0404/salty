@@ -1,0 +1,66 @@
+.experience{
+    padding: 50px 0px;
+    background-color: #FAF8ED;
+
+    &__content{
+        display: flex;
+        align-items: center;
+        gap: 150px;
+
+        &__img{
+
+            .img{
+                width: 540px;
+                height: 580px;
+            }
+        }
+
+        &__el{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .subtitle{
+                font-size: 20px;
+                font-weight: 600;
+                color: $orange;
+            }
+
+            .title{
+                @include content(600, $black)
+            }
+
+            .text{
+                max-width: 450px;
+                @include text(400, #5B5F62)
+            }
+
+            .wrap{
+                display: flex;
+                gap: 20px;
+
+                .card{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 15px;
+                    padding: 20px 20px;
+                    background-color: $white;
+                    border-radius: 14px;
+
+                    .card__item__bold{
+                        font-size: 46px;
+                        font-weight: 600;
+                        color: $orange;
+                    }
+
+                    .card__item__text{
+                        max-width: 100px;
+                        font-size: 21px;
+                        font-weight: 400;
+                        color: #939597;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,85 @@
+.categories{
+    padding: 90px 0px;
+    background-color: #FAF8ED;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+
+        &__header{
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+
+            .el{
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+
+                &__title{
+                    @include content(600, #2D3134)
+                }
+
+                &__text{
+                    max-width: 370px;
+                    @include text(400, #2D3134)
+                }
+            }
+
+            .item{
+                display: flex;
+                gap: 15px;
+                transform: translateY(20px);
+
+                .btns__prev{
+                    padding: 20px 24px;
+                    border: 1px solid #2D3134;
+                    border-radius: 50%;
+                    font-size: 18px;
+                    transition: all 0.3s ease;
+                }
+
+                .btns__next{
+                    padding: 20px 24px;
+                    border: 1px solid #2D3134;
+                    border-radius: 50%;
+                    font-size: 18px;
+                    transition: all 0.3s ease;
+                }
+
+                .btns__next:hover{
+                    color: $white;
+                    background-color: #2D3134;
+                }
+
+                .btns__prev:hover{
+                    color: $white;
+                    background-color: #2D3134;
+                }
+            }
+        }
+
+        .swiper{
+            width: 100%;
+
+            &-slide{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+
+                .swiper__slide__img{
+                    width: 170px;
+                    height: 230px;
+                }
+
+                .swiper__slide__text{
+                    font-size: 26px;
+                    font-weight: 500;
+                    color: #2D3134;
+                }
+            }
+        }
+    }
+}
